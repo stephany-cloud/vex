@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TASK FORCE 141 // EXPEDIENTE: VEX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;500;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="tactical-grid-bg" aria-hidden="true"></div>
+  <div class="scanline-overlay" aria-hidden="true"></div>
+
+  <!-- NAVEGACIÓN HUD -->
+  <header class="hud-header" id="header">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand-logo">
+        <span class="status-dot"></span>
+        <span class="mono">TF-141 //</span> <span class="highlight">VEX</span>
+      </a>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú táctico" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link active" data-index="01">INICIO</a></li>
+          <li><a href="#lore" class="nav-link" data-index="02">LORE &amp; VÍNCULOS</a></li>
+          <li><a href="#cicatrices" class="nav-link" data-index="03">HISTORIAL DE CICATRICES</a></li>
+          <li><a href="#galeria" class="nav-link" data-index="04">GALERÍA</a></li>
+          <li><a href="#contacto" class="nav-link" data-index="05">COMMS / CONTACTO</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. SECCIÓN INICIO (HERO DASHBOARD) -->
+    <section id="inicio" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="classification-badge mono">
+            <span>CLASIFICACIÓN: NIVEL 5 // SOLO PERSONAL AUTORIZADO</span>
+          </div>
+          <h1 class="hero-title">OPERADORA <span class="neon-accent">VEX</span></h1>
+          <p class="hero-subtitle mono">SUMIKO "VEX" TANAKA // UNIDAD: TASK FORCE 141</p>
+
+          <blockquote class="tactical-quote">
+            "No soy un hombre, no soy una mujer. Soy un arma, y el arma no tiene género."
+          </blockquote>
+
+          <div class="specs-grid glass-panel">
+            <div class="spec-item">
+              <span class="spec-label mono">NACIONALIDAD</span>
+              <span class="spec-value">Japonesa (Afiliación UK)</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label mono">ESTATURA</span>
+              <span class="spec-value">160 cm</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label mono">ESPECIALIDAD</span>
+              <span class="spec-value">Infiltración / CQC</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label mono">REGISTRO VOCAL</span>
+              <span class="spec-value">Barítono Modulado</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label mono">ARMAMENTO</span>
+              <span class="spec-value">Karambit / M4A1 / X12</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label mono">RASGO DISTINTIVO</span>
+              <span class="spec-value">Colmillos de plata &amp; Máscara</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#lore" class="btn btn-primary mono">ACCEDER AL EXPEDIENTE</a>
+            <a href="#galeria" class="btn btn-outline mono">ARCHIVO VISUAL</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="dossier-frame glass-panel">
+            <div class="frame-header mono">
+              <span>ID_VISUAL: VEX_SHEET_01</span>
+              <span class="live-indicator">● ACTIVA</span>
+            </div>
+            <img
+              src="./vex.jpg"
+              alt="Ficha técnica y diseño de personaje de Vex"
+              class="hero-img clickable-art"
+              data-title="Ficha Técnica Oficial — Operadora Vex"
+              data-desc="Especificaciones tácticas, armamento (Karambit, M4A1, X12) y detalles anatómicos (colmillos de plata ocultos bajo la media máscara de neopreno)."
+            >
+            <div class="frame-footer mono">
+              <span>FORTALEZAS: SIGILO // GUERRA PSICOLÓGICA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SECCIÓN LORE Y RELACIÓN CON LA TASK FORCE 141 -->
+    <section id="lore" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">// ARCHIVO_02</span>
+          <h2 class="section-title">LORE OPERATIVO &amp; DINÁMICA DE ESCUADRÓN</h2>
+        </div>
+
+        <div class="lore-layout">
+          <article class="lore-bio glass-panel reveal">
+            <h3 class="card-heading">PERFIL PSICOLÓGICO Y ORIGEN</h3>
+            <p>
+              Reclutada bajo protocolos encubiertos tras operaciones de alto riesgo en Asia Oriental, <strong>Vex</strong> opera como el activo más silencioso y letal en espacios cerrados dentro de la <strong>Task Force 141</strong>. Su estatura compacta (160 cm) y extraordinaria flexibilidad le permiten acceder a puntos de infiltración imposibles para el resto del equipo.
+            </p>
+            <p>
+              Porta permanentemente una media máscara táctica rígida que oculta tanto su identidad como sus <strong>colmillos de plata</strong>—prótesis funcionales diseñadas tras un incidente en campo que solo quedan expuestas cuando se retira el equipo en base segura. Su voz grave, de tono barítono modulado, refuerza una presencia intimidante en interrogatorios y guerra psicológica.
+            </p>
+            <div class="weakness-alert mono">
+              <strong>[!] VULNERABILIDAD REGISTRADA:</strong> Pasado que nunca deja atrás. Tendencia al aislamiento táctico cuando el recuerdo de operaciones previas interfiere con el presente.
+            </div>
+          </article>
+
+          <div class="squad-banner glass-panel reveal">
+            <img
+              src="./taskforce141.jpg"
+              alt="Vex junto a Price, Ghost, Gaz y Soap en la Task Force 141"
+              class="squad-img clickable-art"
+              data-title="Task Force 141 — Formación Base"
+              data-desc="Capitán John Price, Simon 'Ghost' Riley, Vex, Kyle 'Gaz' Garrick y John 'Soap' MacTavish en el cuartel operativo."
+            >
+            <div class="squad-caption mono">
+              <span>REGISTRO FOTOGRÁFICO: ESCUADRÓN 141 COMPLETO</span>
+              <span class="click-hint">[CLIC PARA AMPLIAR]</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="relations-wrapper reveal">
+          <div class="relations-header">
+            <h3 class="card-heading">EVALUACIÓN DE VÍNCULOS // TASK FORCE 141</h3>
+            <div class="filter-tabs" role="tablist">
+              <button class="filter-btn active mono" data-operator="all">TODOS</button>
+              <button class="filter-btn mono" data-operator="ghost">GHOST</button>
+              <button class="filter-btn mono" data-operator="soap">SOAP</button>
+              <button class="filter-btn mono" data-operator="price">PRICE</button>
+              <button class="filter-btn mono" data-operator="gaz">GAZ</button>
+            </div>
+          </div>
+
+          <div
