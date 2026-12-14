@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
       impact: 'Docenas de líneas finas como hebras de cabello. No se ven a distancia, pero se palpan. No comprometen la movilidad.',
       imgSrc: './vex.jpg',
       imgTitle: 'Vista posterior — ficha de Vex',
-      imgDesc: 'Vista posterior del operador en la ficha técnica.'
+      imgDesc: 'Vista posterior de Vex en la ficha técnica.'
     },
     {
       id: 'REGISTRO MÉDICO: LOG-02',
