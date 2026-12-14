@@ -115,55 +115,43 @@ document.addEventListener('DOMContentLoaded', () => {
   const scarsData = [
     {
       id: 'REGISTRO MÉDICO: LOG-01',
-      severity: 'SEVERIDAD: ALTA // CICATRIZADA',
-      title: 'Cicatriz en Cruz — Deltoides Izquierdo',
-      origin:
-        'Emboscada cuerpo a cuerpo durante una extracción fallida previa a su ingreso en la Task Force 141. Impacto doble de arma blanca sobre el hombro izquierdo al desviar un golpe letal dirigido al cuello.',
-      impact:
-        'Tejido fibroso consolidado en forma de "X" visible cuando no porta el uniforme táctico completo. No compromete la movilidad articular ni el lanzamiento de precisión.',
-      imgSrc: './b.jpeg',
-      imgTitle: 'Registro Post-Combate — Cicatriz en Cruz (b.jpeg)',
-      imgDesc:
-        'Ilustración original de Nany Kawai mostrando la cicatriz en cruz en el hombro izquierdo de Vex tras el combate.'
+      severity: 'SEVERIDAD: BAJA // CICATRIZADA',
+      title: 'Cicatrices lineales — Espalda',
+      origin: 'Castigos físicos repetidos durante la infancia y la adolescencia, aplicados con vara de bambú.',
+      impact: 'Docenas de líneas finas como hebras de cabello. No se ven a distancia, pero se palpan. No comprometen la movilidad.',
+      imgSrc: './vex.jpg',
+      imgTitle: 'Vista posterior — ficha de Vex',
+      imgDesc: 'Vista posterior del operador en la ficha técnica.'
     },
     {
       id: 'REGISTRO MÉDICO: LOG-02',
-      severity: 'SEVERIDAD: MEDIA-ALTA // RECURRENTE',
-      title: 'Laceración Profunda — Antebrazo Izquierdo',
-      origin:
-        'Cortes defensivos provocados al bloquear hojas tácticas en enfrentamientos CQC (combate a corta distancia) sin protección balística en los brazos.',
-      impact:
-        'Múltiples marcas lineales longitudinales. Vex suele vendar o cubrir la zona durante infiltraciones prolongadas para evitar rastros hemáticos.',
-      imgSrc: './b.jpeg',
-      imgTitle: 'Evidencia de Combate en Antebrazo (b.jpeg)',
-      imgDesc:
-        'Detalle del brazo izquierdo tras enfrentamiento con cuchillo de combate.'
+      severity: 'SEVERIDAD: PERMANENTE // IMPLANTE',
+      title: 'Colmillos de plata — Maxilar superior',
+      origin: 'Implantados a los 19 años por capricho de un cliente, con la autorización de su padre, como marca de propiedad.',
+      impact: 'Dos colmillos de acero quirúrgico con aleación de plata, algo más largos que los naturales. No se pueden retirar sin cirugía. Solo se ven con la boca abierta; la máscara los oculta.',
+      imgSrc: './vex.jpg',
+      imgTitle: 'Detalle de los colmillos — ficha de Vex',
+      imgDesc: 'Recuadro de la ficha con los colmillos de plata.'
     },
     {
       id: 'REGISTRO MÉDICO: LOG-03',
-      severity: 'SEVERIDAD: CRÍTICA // PRÓTESIS TÁCTICA',
-      title: 'Trauma Maxilofacial & Colmillos de Plata',
-      origin:
-        'Fractura dental severa sufrida durante un interrogatorio hostil antes de su rescate. Reconstrucción quirúrgica mediante implantes caninos de aleación de plata.',
-      impact:
-        'Ligeramente más largos que los caninos normales; imperceptibles con la boca cerrada. Su media máscara rígida protege la mandíbula de nuevos impactos.',
-      imgSrc: './vex.jpg',
-      imgTitle: 'Detalle Anatómico — Colmillos de Plata (vex.jpg)',
-      imgDesc:
-        'Vista sin máscara donde se aprecian los colmillos de plata implantados.'
+      severity: 'SEVERIDAD: ALTA // CICATRIZADA',
+      title: 'Cicatriz en X — Deltoides izquierdo',
+      origin: 'Herida de bala recibida durante una operación, al interponerse para proteger al Capitán Price.',
+      impact: 'Reparada quirúrgicamente. Dejó una cicatriz limpia en forma de X. No compromete la movilidad.',
+      imgSrc: './b.jpeg',
+      imgTitle: 'Tras el combate — cicatriz en X',
+      imgDesc: 'Ilustración original de Nany Kawai.'
     },
     {
       id: 'REGISTRO MÉDICO: LOG-04',
-      severity: 'SEVERIDAD: MODERADA // EN RECUPERACIÓN',
-      title: 'Contusiones Costales y Torso',
-      origin:
-        'Impactos contundentes recibidos durante maniobras evasivas de alto impacto y caídas controladas desde estructuras elevadas.',
-      impact:
-        'Hematomas extensos en zona intercostal y abdominal que no reducen su umbral de resistencia ni su agilidad en tejados.',
-      imgSrc: './c.jpeg',
-      imgTitle: 'Maniobra de Infiltración en Tejados (c.jpeg)',
-      imgDesc:
-        'Ilustración original de Nany Kawai demostrando la flexibilidad y exigencia física de Vex.'
+      severity: 'SEVERIDAD: MEDIA // CICATRIZADA',
+      title: 'Cicatriz lineal — Antebrazo izquierdo',
+      origin: 'Herida de cuchillo recibida durante una emboscada y un combate cuerpo a cuerpo.',
+      impact: 'Recorre la cara interna del antebrazo, de la muñeca al codo. No limita la función del brazo.',
+      imgSrc: './b.jpeg',
+      imgTitle: 'Tras el combate — antebrazo',
+      imgDesc: 'Ilustración original de Nany Kawai.'
     }
   ];
 
@@ -196,6 +184,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ========================================================================
      5. FILTROS DE GALERÍA
      ======================================================================== */
+  if (scarTabs[0]) scarTabs[0].click();
   const galFilterBtns = document.querySelectorAll('.gal-filter');
   const galleryCards = document.querySelectorAll('.gallery-card');
 
